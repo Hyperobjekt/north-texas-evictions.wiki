@@ -1,5 +1,3 @@
-# North Texas Eviction Project 2.0 Discovery
-
 ## Summary
 
 | Feature                                                   | Priority | Effort | Include in 2.0 |
