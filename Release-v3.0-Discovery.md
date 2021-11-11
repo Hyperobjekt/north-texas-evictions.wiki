@@ -1,19 +1,24 @@
 ## Summary
 
+- Priority estimates: 1-5, where 1 is highest priority and 5 is lowest priority
+- Effort estimates: 1-5, where 1 is least effort to implement, and 5 is most effort to implement
+
 | Feature                                                                         | Priority | Effort | Include in 3.0 |
 | ------------------------------------------------------------------------------- | -------- | ------ | -------------- |
-| [Time Series Improvements](#time-series-improvements)                           |          |        |                |
-| [Location Comparison](#location-comparison)                                     |          |        |                |
-| [Table + Data Download](#table--data-download)*                                 |          |        |                |
-| [Report Export](#report-export)*                                                |          |        |                |
-| [Update Summary for Selected Locations](#update-summary-for-selected-locations) |          |        |                |
-| [Sub-precinct Geography](#sub-precinct-geography)                               |          |        |                |
+| [Time Series Events](#time-series-events)                           |          | 2       |                |
+| [Time Range Comparison](#time-range-comparison)                                 |          | 3       |                |
+| [Preset Views](#preset-views)                                                   |          | 2       |                |
+| [Location Comparison](#location-comparison)                                     |          | 1       |                |
+| [Table + Data Download](#table--data-download)\*                                |          | 2       |                |
+| [Report Export](#report-export)\*                                               |          | 5       |                |
+| [Update Summary for Selected Locations](#update-summary-for-selected-locations) |          | 1       |                |
+| [Sub-precinct Geography](#sub-precinct-geography)                               |          | 3       |                |
 
 \*action items for CPAL team
 
 **Target Release Date:** TBD
 
-## Time Series Improvements
+## Time Series Events
 
 ### Goals
 
@@ -30,26 +35,37 @@ Notes from last release discovery:
 
 - include federal moratorium, texas supreme court emergency order, potential state-level events.
   - potential for both date ranges and individual date
-  - CPAL team to provide events
-- add preset views of common location comparisons (**feature**)
-  - based on region, or common properties (population, # renter households)
-  - ~5 presets, provided by CPAL team
-- provide events via github data file
+- CPAL team to provide events via github data file
 
-
-## Time Range Comparison 
+## Time Range Comparison
 
 - allow for multiple time range comparisons (compare to pre-covid, seasonal trends)
 
 ### Discussion
 
-- what should multiple time range comparisons look like?
+- what should time range comparisons look like?
 
 ### Notes
 
-- pre-covid comparison is most common
-- comparison to historical average
-- Lane follow up with potential solution
+- comparison to pre-covid
+- could look something like [the ETS comparison to average in the "changes in eviction filings" section](https://evictionlab.org/eviction-tracking/houston-tx/#changes-in-eviction-filings)
+- integrate into location panel
+
+## Preset Views
+
+### Goals
+
+discussed in release v3.0 discovery meeting:
+
+- provide user's with preset views for common comparisons
+
+### Notes
+
+- add preset selection for views of common location comparisons
+  - based on region, or common properties (population, # renter households)
+  - ~5 presets
+- could serve as an entry point to the tool
+- **FOLLOW UP**: CPAL team to provide preset views
 
 ## Location Comparison
 
@@ -81,10 +97,10 @@ _From Michael via email:_
 
 > One of my main thoughts has to do with maybe a longer-term addition to the site, but I would love the ability to allow users to select multiple geographies and have it present a table that can be exported summarizing evictions across specific date ranges (by month, week etc.) for their personal use.
 
-- allow user's to see summary of data for regions they are interested in
-- allow user's to aggregate data for given time ranges (weekly, monthly, etc.)
+- allow user's to access more detailed data for regions they are interested in
+- ~~allow user's to aggregate data for given time ranges (weekly, monthly, etc.)~~
 - allow user's to export data files for personal use
-- for data journalists and experts (advanced usage)
+- for data journalists and experts (advanced usage, more technical users)
 
 ### Discussion
 
@@ -93,8 +109,8 @@ _From Michael via email:_
 
 ### Notes
 
+- a "download data" option on the location card should meet the goals for this feature
 - **FOLLOW UP**: CPAL team to provide a sample of what this export should look like? (e.g sample csv file)
-- use totals for data (w/o case number)
 
 ## Report Export
 
@@ -102,7 +118,7 @@ _From Michael via email:_
 
 - allow users to generate a report for offline use
 - hand out at meetings / advocate groups
-- for elected staff, students (etc.)
+- for elected staff, students (less technical users)
 
 ### Discussion
 
@@ -115,7 +131,7 @@ _From Michael via email:_
 
 - **ACTION ITEM: CPAL team to provide sample of what export should contain**
 - top: map of geometry, bottom: columns for data points, include time series (multiple, for different metrics and ranges)
-- potential for comparison
+- potential need for comparison
 
 ## Update Summary for Selected Locations
 
@@ -131,7 +147,7 @@ _From Michael via email:_
 
 ### Notes
 
-- accepted
+- proposed solution satisfies the goals for this feature
 
 ## Sub-precinct Geography
 
@@ -150,11 +166,12 @@ From Michael via email:
 ### Notes
 
 - view via preset or search
-OR
+  OR
 - split time series into sub-precincts when viewing time series
   - show sub-precincts nested under the precinct
+- Lane will follow up with more details on potential solution
 
-## Additions
+## Additional Discussion
 
-- add years to chart axis
+- bug: add years to chart axis labels when spanning multiple years (e.g. Jan '19, Jan '20, etc.)
 - bug: when switching to monthly aggregate view for all time, the span across years is not correct
