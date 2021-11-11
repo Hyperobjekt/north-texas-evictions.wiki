@@ -96,6 +96,8 @@ _From Michael via email:_
 
 - **proposed solution**: add a selection control to the summary card where user's can toggle between a summary for "All data" and "selected locations"
 
+![summary preview](https://github.com/Hyperobjekt/north-texas-evictions/raw/development/public/assets/summary-preview.png)
+
 ## Sub-precinct Geography
 
 ### Goals
