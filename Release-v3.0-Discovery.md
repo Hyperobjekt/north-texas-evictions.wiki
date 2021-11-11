@@ -1,15 +1,17 @@
 ## Summary
 
-| Feature                                                                         | Priority | Effort | Include in 2.0 |
+| Feature                                                                         | Priority | Effort | Include in 3.0 |
 | ------------------------------------------------------------------------------- | -------- | ------ | -------------- |
 | [Time Series Improvements](#time-series-improvements)                           |          |        |                |
 | [Location Comparison](#location-comparison)                                     |          |        |                |
-| [Table + Data Download](#table--data-download)                                  |          |        |                |
-| [Report Export](#report-export)                                                 |          |        |                |
+| [Table + Data Download](#table--data-download)*                                 |          |        |                |
+| [Report Export](#report-export)*                                                |          |        |                |
 | [Update Summary for Selected Locations](#update-summary-for-selected-locations) |          |        |                |
 | [Sub-precinct Geography](#sub-precinct-geography)                               |          |        |                |
 
 \*action items for CPAL team
+
+**Target Release Date:** TBD
 
 ## Time Series Improvements
 
