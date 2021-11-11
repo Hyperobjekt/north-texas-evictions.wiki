@@ -19,17 +19,18 @@
 
 Notes from last release discovery:
 
-- tell story between events that happen and what that looks like with evictions (eg. end of moratorium)
+- tell story between important events and the impact they have had on evictions (eg. moratoriums, rent assistance, etc.)
 - allow for multiple time range comparisons
 
 ### Discussion
 
 - which events would we want to show on the time series?
+  - will the CPAL team want access via CMS to add new events?
 - what should multiple time range comparisons look like?
 
 ### Notes
 
--
+- 
 
 ## Location Comparison
 
@@ -50,7 +51,7 @@ From previous discovery iteration:
 
 ### Notes
 
--
+- 
 
 ## Table + Data Download
 
