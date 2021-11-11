@@ -5,9 +5,9 @@
 
 | Feature                                                                         | Priority | Effort | Include in 3.0 |
 | ------------------------------------------------------------------------------- | -------- | ------ | -------------- |
-| [Time Series Events](#time-series-events)                           |          | 2       |                |
+| [Time Series Events](#time-series-events)                                       |          | 2       |                |
 | [Time Range Comparison](#time-range-comparison)                                 |          | 3       |                |
-| [Preset Views](#preset-views)                                                   |          | 2       |                |
+| [Preset Views](#preset-views)*                                                  |          | 2       |                |
 | [Location Comparison](#location-comparison)                                     |          | 1       |                |
 | [Table + Data Download](#table--data-download)\*                                |          | 2       |                |
 | [Report Export](#report-export)\*                                               |          | 5       |                |
