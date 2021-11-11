@@ -20,17 +20,36 @@
 Notes from last release discovery:
 
 - tell story between important events and the impact they have had on evictions (eg. moratoriums, rent assistance, etc.)
-- allow for multiple time range comparisons
 
 ### Discussion
 
 - which events would we want to show on the time series?
   - will the CPAL team want access via CMS to add new events?
+
+### Notes
+
+- include federal moratorium, texas supreme court emergency order, potential state-level events.
+  - potential for both date ranges and individual date
+  - CPAL team to provide events
+- add preset views of common location comparisons (**feature**)
+  - based on region, or common properties (population, # renter households)
+  - ~5 presets, provided by CPAL team
+- provide events via github data file
+
+
+## Time Range Comparison 
+
+- allow for multiple time range comparisons (compare to pre-covid, seasonal trends)
+
+### Discussion
+
 - what should multiple time range comparisons look like?
 
 ### Notes
 
-- 
+- pre-covid comparison is most common
+- comparison to historical average
+- Lane follow up with potential solution
 
 ## Location Comparison
 
@@ -51,7 +70,8 @@ From previous discovery iteration:
 
 ### Notes
 
-- 
+- proposed solution acceptable for side-by-side
+- for different year comparison, integrate into location panel (see Time Range Comparison feature)
 
 ## Table + Data Download
 
@@ -64,6 +84,7 @@ _From Michael via email:_
 - allow user's to see summary of data for regions they are interested in
 - allow user's to aggregate data for given time ranges (weekly, monthly, etc.)
 - allow user's to export data files for personal use
+- for data journalists and experts (advanced usage)
 
 ### Discussion
 
@@ -73,21 +94,28 @@ _From Michael via email:_
 ### Notes
 
 - **FOLLOW UP**: CPAL team to provide a sample of what this export should look like? (e.g sample csv file)
+- use totals for data (w/o case number)
 
 ## Report Export
 
 ### Goals
 
 - allow users to generate a report for offline use
+- hand out at meetings / advocate groups
+- for elected staff, students (etc.)
 
 ### Discussion
 
 - what will they use this report for?
 - what data should be prioritized? (map, time series, table, etc.)
+- for users less comfortable navigating the digital tool
+  - identify trend + where they're happening
 
 ### Notes
 
 - **ACTION ITEM: CPAL team to provide sample of what export should contain**
+- top: map of geometry, bottom: columns for data points, include time series (multiple, for different metrics and ranges)
+- potential for comparison
 
 ## Update Summary for Selected Locations
 
@@ -100,6 +128,10 @@ _From Michael via email:_
 - **proposed solution**: add a selection control to the summary card where user's can toggle between a summary for "All data" and "selected locations"
 
 ![summary preview](https://github.com/Hyperobjekt/north-texas-evictions/raw/development/public/assets/summary-preview.png)
+
+### Notes
+
+- accepted
 
 ## Sub-precinct Geography
 
@@ -117,4 +149,12 @@ From Michael via email:
 
 ### Notes
 
--
+- view via preset or search
+OR
+- split time series into sub-precincts when viewing time series
+  - show sub-precincts nested under the precinct
+
+## Additions
+
+- add years to chart axis
+- bug: when switching to monthly aggregate view for all time, the span across years is not correct
