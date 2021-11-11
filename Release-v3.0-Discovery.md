@@ -67,13 +67,12 @@ _From Michael via email:_
 
 ### Discussion
 
-- can the CPAL team provide a sample of what this export should look like? (e.g sample csv file)
 - would adding a "download data" button in the location comparison meet the goals for this feature
   - if not, what additional features are needed?
 
 ### Notes
 
--
+- **FOLLOW UP**: CPAL team to provide a sample of what this export should look like? (e.g sample csv file)
 
 ## Report Export
 
