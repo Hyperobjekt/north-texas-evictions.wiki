@@ -44,7 +44,7 @@ From previous discovery iteration:
 
 ### Discussion
 
--
+- prototype solution: https://deploy-preview-120--north-texas-evictions.netlify.app/
 
 ### Notes
 
@@ -66,6 +66,7 @@ _From Michael via email:_
 
 - can the CPAL team provide a sample of what this export should look like? (e.g sample csv file)
 - would adding a "download data" button in the location comparison meet the goals for this feature
+  - if not, what additional features are needed?
 
 ### Notes
 
