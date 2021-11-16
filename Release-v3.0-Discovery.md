@@ -12,7 +12,7 @@
 | [Table + Data Download](#table--data-download)\*                                |          | 2       |                |
 | [Report Export](#report-export)\*                                               |          | 5       |                |
 | [Update Summary for Selected Locations](#update-summary-for-selected-locations) |          | 1       |                |
-| [Sub-precinct Geography](#sub-precinct-geography)                               |          | 3       |                |
+| [Sub-precincts in Time Series](#sub-precincts-in-time-series)                   |          | 3       |                |
 
 \*action items for CPAL team
 
@@ -157,7 +157,7 @@ _From Michael via email:_
 
 - proposed solution satisfies the goals for this feature
 
-## Sub-precinct Geography
+## Sub-precincts In Time Series
 
 ### Goals
 
@@ -173,11 +173,8 @@ From Michael via email:
 
 ### Notes
 
-- view via preset or search
-  OR
-- split time series into sub-precincts when viewing time series
+- Desired approach: allow user to split time series into sub-precincts when viewing Dallas precincts on time series
   - show sub-precincts nested under the precinct
-- Lane will follow up with more details on potential solution
 
 ## Additional Discussion
 
