@@ -1,4 +1,4 @@
-## Summary
+### ### ## Summary
 
 - Priority estimates: 1-5, where 1 is highest priority and 5 is lowest priority
 - Effort estimates: 1-5, where 1 is least effort to implement, and 5 is most effort to implement
@@ -36,6 +36,14 @@ Notes from last release discovery:
 - include federal moratorium, texas supreme court emergency order, potential state-level events.
   - potential for both date ranges and individual date
 - CPAL team to provide events via github data file
+- Dates provided so far by the CPAL team (via email) 
+     - Federal Moratorium
+          - September 4, 2020: CDC Eviction Moratorium Order begins.
+          - August 26, 2021: CDC Eviction Moratorium Order ends when the United States Supreme Court blocks the Order.
+     - State of Texas
+          - March 31, 2021: Texas Supreme Court's 34th Emergency Order expires, effectively ending enforcement of CDC Eviction Moratorium statewide.
+     - Other: There have been 44 emergency orders from the Texas Supreme Court since the start of COVID, so, in theory, there are many more milestones we could add to the time series, but the March 31st date is the most significant because Justices of the Peace were effectively told they no longer needed to enforce the CDC Moratorium.
+
 
 ## Time Range Comparison
 
