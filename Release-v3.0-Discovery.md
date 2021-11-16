@@ -1,4 +1,4 @@
-### ### ## Summary
+### Summary
 
 - Priority estimates: 1-5, where 1 is highest priority and 5 is lowest priority
 - Effort estimates: 1-5, where 1 is least effort to implement, and 5 is most effort to implement
