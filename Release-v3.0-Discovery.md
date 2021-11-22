@@ -5,14 +5,14 @@
 
 | Feature                                                                         | Priority | Effort | Include in 3.0 |
 | ------------------------------------------------------------------------------- | -------- | ------ | -------------- |
-| [Time Series Events](#time-series-events)                                       |          | 2       |                |
-| [Time Range Comparison](#time-range-comparison)                                 |          | 3       |                |
-| [Preset Views](#preset-views)*                                                  |          | 2       |                |
-| [Location Comparison](#location-comparison)                                     |          | 1       |                |
-| [Table + Data Download](#table--data-download)\*                                |          | 2       |                |
-| [Report Export](#report-export)\*                                               |          | 5       |                |
-| [Update Summary for Selected Locations](#update-summary-for-selected-locations) |          | 1       |                |
-| [Sub-precincts in Time Series](#sub-precincts-in-time-series)                   |          | 3       |                |
+| [Time Series Events](#time-series-events)                                       | 4        | 2      |                |
+| [Time Range Comparison](#time-range-comparison)                                 | 2        | 3      |                |
+| [Preset Views](#preset-views)*                                                  | 2        | 2      |                |
+| [Location Comparison](#location-comparison)                                     | 3        | 1      |                |
+| [Table + Data Download](#table--data-download)\*                                | 4        | 2      |                |
+| [Report Export](#report-export)\*                                               | 3        | 5      |                |
+| [Update Summary for Selected Locations](#update-summary-for-selected-locations) | 1        | 1      |                |
+| [Sub-precincts in Time Series](#sub-precincts-in-time-series)                   | 1        | 3      |                |
 
 \*action items for CPAL team
 
@@ -75,6 +75,12 @@ discussed in release v3.0 discovery meeting:
 - could serve as an entry point to the tool
 - **FOLLOW UP**: CPAL team to provide preset views
 
+**Follow up from Nov. 19 email:**
+
+We've evolved our thinking on this a bit. After discussing, it seems like the most important preset features are:
+- Ability for the user to compare present-day data to pre-COVID. Since we have limited data, let's say pre-COVID = 2019 data.
+- Some call-out for top 5 eviction filing locations and eviction filing rate locations, based on whatever geography and time is selected by the user (e.g., if I had census tracts selected for Dallas County for 2021, this call-out would feature the top 5 tracts in eviction filings and the top 5 tracts in eviction filing rates).
+
 ## Location Comparison
 
 ### Goals
@@ -120,6 +126,10 @@ _From Michael via email:_
 - a "download data" option on the location card should meet the goals for this feature
 - **FOLLOW UP**: CPAL team to provide a sample of what this export should look like? (e.g sample csv file)
 
+**Follow up from Nov. 19 email:**
+
+- Owen and Michael will follow with more thoughts on this, but would it be possible to offer both a wide and tall download option for users? If not feasible, then we would prioritize the wide option over the tall.
+
 ## Report Export
 
 ### Goals
@@ -140,6 +150,10 @@ _From Michael via email:_
 - **ACTION ITEM: CPAL team to provide sample of what export should contain**
 - top: map of geometry, bottom: columns for data points, include time series (multiple, for different metrics and ranges)
 - potential need for comparison
+
+**Follow up from Nov. 19 email:**
+
+- What if, instead of a report (like the school-level reports in the CRE), we had a screenshot and/or 'download chart' function instead? As we were discussing internally, we're not sure we need reports in the same way that we did with the CRE. Rather, users need to be able to grab snippets of info for various purposes -- e.g., to add to a slide in a presentation -- that could probably be accomplished with a screenshot feature (like the little camera in the CRE) or a download chart feature (like a button on the map, time series, and place summary cards that would download the image as a png). If this is feasible, then we don't actually need a formal report export option. If this is not feasible, then the report export would become very low priority (5) because of the complexity of solving for a number of possible use cases.
 
 ## Update Summary for Selected Locations
 
