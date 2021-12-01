@@ -21,7 +21,7 @@ This major release will consist of a collection of smaller releases, outlined be
 
 ### v3.0.0 (Jan 24 - Feb 4, release. Feb 7)
 
-- (TBD) Show event overlays on time series
+- ([#72](https://app.zenhub.com/workspaces/nt-evictions-6104348a917ef90013df21bf/issues/hyperobjekt/north-texas-evictions/72)) Show event overlays on time series
 - ([#76](https://app.zenhub.com/workspaces/nt-evictions-6104348a917ef90013df21bf/issues/hyperobjekt/north-texas-evictions/76)) Allow user to download data for selected locations
 
 ## Roadmap
