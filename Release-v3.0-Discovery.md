@@ -10,7 +10,7 @@
 | [Preset Views](#preset-views)*                                                  | 2        | 2      | 2.2               |
 | [Location Comparison](#location-comparison)                                     | 3        | 1      | 2.1               |
 | [Table + Data Download](#table--data-download)\*                                | 4        | 2      | 3.0               |
-| [Report Export](#report-export)\*                                               | 3        | 5      | 2.3               |
+| [Report Export](#report-export)\*                                               | 5        | 5      | 2.3               |
 | [Update Summary for Selected Locations](#update-summary-for-selected-locations) | 1        | 1      | 2.1               |
 | [Sub-precincts in Time Series](#sub-precincts-in-time-series)                   | 1        | 3      | 2.1               |
 
