@@ -5,7 +5,7 @@ This major release will consist of a collection of smaller releases, outlined be
 ### v2.1.0 (Nov. 29 - Dec. 10, release on Dec. 13)
 
 - ([#124](https://github.com/Hyperobjekt/north-texas-evictions/issues/124)) Update summary to include selected (visible) locations option
-- ([#125](https://app.zenhub.com/workspaces/nt-evictions-6104348a917ef90013df21bf/issues/hyperobjekt/north-texas-evictions/125)) Add hotspots summary for current view
+- ([#135](https://app.zenhub.com/workspaces/nt-evictions-6104348a917ef90013df21bf/issues/hyperobjekt/north-texas-evictions/125)) Add hotspots summary for current view
 - ([#132](https://app.zenhub.com/workspaces/nt-evictions-6104348a917ef90013df21bf/issues/hyperobjekt/north-texas-evictions/132)) Show sub-precincts in time series
 - ([#75](https://github.com/Hyperobjekt/north-texas-evictions/issues/75)) Allow side-by-side comparison of locations
 
